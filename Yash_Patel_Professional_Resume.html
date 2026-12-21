@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional fresher resume of Yash Patel, B.Tech Computer Science and Engineering student." />
+  <title>Yash Patel | Resume</title>
+  <style>
+    :root {
+      --ink: #17243a;
+      --muted: #5b6678;
+      --accent: #147d83;
+      --line: #dce4eb;
+      --paper: #ffffff;
+      --soft: #f3f7f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: #e9eef2;
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      line-height: 1.48;
+    }
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .toolbar button {
+      border: 0;
+      border-radius: 7px;
+      padding: 10px 15px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toolbar button.secondary { background: var(--accent); }
+    .resume {
+      width: min(900px, 100%);
+      min-height: 1120px;
+      margin: 0 auto;
+      padding: 46px 54px 42px;
+      background: var(--paper);
+      box-shadow: 0 12px 38px rgba(23, 36, 58, .12);
+    }
+    header {
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--ink);
+    }
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 36px;
+      line-height: 1.1;
+      letter-spacing: 1.2px;
+      font-weight: 750;
+    }
+    .headline {
+      margin: 8px 0 13px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 18px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .contact span { white-space: nowrap; }
+    a { color: inherit; text-decoration: none; }
+    main { padding-top: 8px; }
+    section { margin-top: 20px; break-inside: avoid; }
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    h2::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+    }
+    p { margin: 0; font-size: 13px; color: #344154; }
+    .education-item, .project-item { margin-bottom: 10px; }
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .item-title { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .date { color: var(--muted); font-size: 12px; white-space: nowrap; }
+    .subline { margin-top: 2px; color: var(--muted); font-size: 12px; }
+    ul { margin: 7px 0 0; padding-left: 18px; }
+    li { margin: 3px 0; color: #344154; font-size: 12.5px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px 24px;
+    }
+    .skill-group strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--ink);
+      font-size: 12.5px;
+    }
+    .skill-group span { color: #435064; font-size: 12.5px; }
+    .interest-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 4px;
+    }
+    .interest-list span {
+      padding: 5px 9px;
+      border: 1px solid #dce8e9;
+      border-radius: 4px;
+      background: var(--soft);
+      color: #36515a;
+      font-size: 11.5px;
+    }
+    .note {
+      margin-top: 23px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      color: #7b8795;
+      font-size: 10px;
+    }
+    @media (max-width: 640px) {
+      body { padding: 12px 8px; }
+      .resume { padding: 30px 22px; min-height: auto; }
+      h1 { font-size: 30px; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .item-top { display: block; }
+      .date { display: block; margin-top: 2px; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { padding: 0; background: #fff; }
+      .toolbar { display: none; }
+      .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        padding: 17mm 18mm 15mm;
+        box-shadow: none;
+      }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="secondary" onclick="window.print()">Save / Print as PDF</button>
+  </div>
+
+  <article class="resume">
+    <header>
+      <h1>YASH PATEL</h1>
+      <div class="headline">Computer Science &amp; Engineering Student</div>
+      <div class="contact">
+        <span>[Phone Number]</span>
+        <span>[Professional Email]</span>
+        <span>[City, Gujarat, India]</span>
+        <span><a href="https://www.linkedin.com/" target="_blank" rel="noopener">[LinkedIn Profile]</a></span>
+        <span><a href="https://github.com/" target="_blank" rel="noopener">[GitHub Profile]</a></span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Professional Summary</h2>
+        <p>
+          Motivated Computer Science and Engineering student at Parul University with foundational
+          knowledge of programming and a growing interest in Artificial Intelligence, Machine Learning,
+          robotics, and cloud technologies. Eager to strengthen problem-solving skills, build practical
+          projects, and learn emerging technologies. Looking for opportunities to contribute, gain
+          hands-on experience, and grow as a technology professional.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="education-item">
+          <div class="item-top">
+            <div class="item-title">Bachelor of Technology (B.Tech) — Computer Science &amp; Engineering</div>
+            <div class="date">Expected Graduation: 2028</div>
+          </div>
+          <div class="subline">Parul University, Gujarat, India</div>
+          <div class="subline">Currently pursuing — 5th Semester</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <strong>Programming Languages</strong>
+            <span>Python (Basic), C++ (Basic), Java (Basic), C (Basic)</span>
+          </div>
+          <div class="skill-group">
+            <strong>Web Technologies</strong>
+            <span>HTML (Basic)</span>
+          </div>
+          <div class="skill-group">
+            <strong>Tools</strong>
+            <span>Visual Studio Code</span>
+          </div>
+          <div class="skill-group">
+            <strong>Core Strengths</strong>
+            <span>Willingness to learn, logical thinking, problem solving</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Academic Work</h2>
+        <div class="project-item">
+          <div class="item-top">
+            <div class="item-title">Serverless Cloud Resource Optimizer</div>
+            <div class="date">Academic Presentation</div>
+          </div>
+          <ul>
+            <li>Explored the concept of an automated FinOps pipeline for monitoring cloud resource usage and identifying cost-optimization opportunities.</li>
+            <li>Studied how serverless automation can support more efficient cloud infrastructure management.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Areas of Interest</h2>
+        <div class="interest-list">
+          <span>Artificial Intelligence</span>
+          <span>Machine Learning</span>
+          <span>Generative AI</span>
+          <span>Robotics</span>
+          <span>Cloud Computing</span>
+          <span>Software Development</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Career Objective</h2>
+        <p>
+          To begin my career in the technology industry, apply my academic knowledge to real-world
+          challenges, and continuously develop the technical and professional skills required to become
+          a capable AI and software engineering professional.
+        </p>
+      </section>
+
+      <div class="note">
+        Before applying: replace all bracketed contact details with your real information. Add verified
+        projects, certifications, achievements, and grades only when applicable.
+      </div>
+    </main>
+  </article>
+</body>
+</html>
